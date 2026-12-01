@@ -12,6 +12,10 @@ env:
 jobs:
   build:
     runs-on: ubuntu-latest
+    environment: Production
+    permissions:
+      contents: write
+      id-token: write
     steps:
       - uses: actions/checkout@v4
       - name: Check github.ref starts with 'refs/tags/'
@@ -31,9 +35,6 @@ jobs:
         uses: actions/setup-dotnet@v4
         with:
           dotnet-version: 7.0.x
-          source-url: https://api.nuget.org/v3/index.json
-        env:
-          NUGET_AUTH_TOKEN: ${{secrets.CONV_NUGET_AUTH_TOKEN}}
       - name: Install dependencies
         run: dotnet restore
       - name: Build solution [Release]
@@ -46,8 +47,13 @@ jobs:
           name: Nuget packages
           path: |
             out/*
+      - name: Log in to NuGet
+        id: nuget-login
+        uses: NuGet/login@v1
+        with:
+          user: ${{ vars.NUGET_USER }}
       - name: Publish Nuget packages to Nuget registry
-        run: dotnet nuget push "out/*" -k ${{secrets.CONV_NUGET_AUTH_TOKEN}}
+        run: dotnet nuget push "out/*" --api-key "${{ steps.nuget-login.outputs.NUGET_API_KEY }}" --source https://api.nuget.org/v3/index.json
       - name: Upload Nuget packages as release artifacts
         uses: actions/github-script@v6
         with:
