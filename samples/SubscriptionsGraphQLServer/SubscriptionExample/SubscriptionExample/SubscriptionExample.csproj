@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk.Web">
 
   <PropertyGroup>
-    <TargetFrameworks>net6.0</TargetFrameworks>
+    <TargetFrameworks>net11.0</TargetFrameworks>
     <AspNetCoreHostingModel>InProcess</AspNetCoreHostingModel>
     <DockerDefaultTargetOS>Linux</DockerDefaultTargetOS>
     <UserSecretsId>753d5ae8-af8c-469c-963e-7c45ef13bd7d</UserSecretsId>
@@ -9,12 +9,14 @@
   </PropertyGroup>
 
   <ItemGroup>
-    <PackageReference Include="GraphQL.SystemTextJson" Version="8.0.0" />
-    <PackageReference Include="GraphQL.MicrosoftDI" Version="8.0.0" />
-    <PackageReference Include="GraphQL.Server.Transports.AspNetCore" Version="8.0.0" />
+    <PackageReference Include="GraphQL.SystemTextJson" Version="8.8.5" />
+    <PackageReference Include="GraphQL.MicrosoftDI" Version="8.8.5" />
+    <!-- GraphQL Server 8.3.1 fixed extra WebSocket messages caused by .NET 11 JSON stream flushes.
+         https://github.com/graphql-dotnet/server/releases/tag/8.3.1 -->
+    <PackageReference Include="GraphQL.Server.Transports.AspNetCore" Version="8.3.3" />
     <PackageReference Include="GraphQL.Server.Ui.Playground" Version="8.0.0" />
-    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.16.1" />
-    <PackageReference Include="System.Reactive" Version="5.0.0" />
+    <PackageReference Include="Microsoft.VisualStudio.Azure.Containers.Tools.Targets" Version="1.23.0" />
+    <PackageReference Include="System.Reactive" Version="7.0.0" />
   </ItemGroup>
 
   <ItemGroup>
