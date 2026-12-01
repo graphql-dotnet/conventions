@@ -2,6 +2,6 @@ namespace GraphQL.Conventions.Adapters.Engine.ErrorTransformations
 {
     public interface IErrorTransformation
     {
-        ExecutionErrors Transform(ExecutionErrors errors);
+        public ExecutionErrors Transform(ExecutionErrors errors);
     }
 }

@@ -126,12 +126,12 @@ public class EndToEndTests
         using var webApp = new WebApplicationFactory<Program>();
         using var server = webApp.Server;
         var websocketTask = VerifyGraphQLWebSocketsAsync(server, querySubscription, expectedSubscription);
-        await VerifyGraphQLPostAsync(server, query: query1, expected: expected1).ConfigureAwait(false);
-        await VerifyGraphQLPostAsync(server, query: query2, expected: expected2).ConfigureAwait(false);
-        await VerifyGraphQLPostAsync(server, query: query3, expected: expected3).ConfigureAwait(false);
-        await VerifyGraphQLPostAsync(server, query: query4, expected: expected4).ConfigureAwait(false);
-        await VerifyGraphQLPostAsync(server, query: query5, expected: expected5).ConfigureAwait(false);
-        await websocketTask.ConfigureAwait(false);
+        await VerifyGraphQLPostAsync(server, query: query1, expected: expected1);
+        await VerifyGraphQLPostAsync(server, query: query2, expected: expected2);
+        await VerifyGraphQLPostAsync(server, query: query3, expected: expected3);
+        await VerifyGraphQLPostAsync(server, query: query4, expected: expected4);
+        await VerifyGraphQLPostAsync(server, query: query5, expected: expected5);
+        await websocketTask;
     }
 
     private static async Task VerifyGraphQLPostAsync(

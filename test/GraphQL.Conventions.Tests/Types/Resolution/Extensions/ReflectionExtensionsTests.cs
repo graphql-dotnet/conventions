@@ -89,7 +89,7 @@ namespace Tests.Types.Resolution.Extensions
         private interface ITestInterface1<out T>
         {
             // ReSharper disable once UnusedMember.Global
-            T Item => throw new NotImplementedException();
+            public T Item => throw new NotImplementedException();
         }
 
         private interface ITestInterface2<out T> : ITestInterface1<T>

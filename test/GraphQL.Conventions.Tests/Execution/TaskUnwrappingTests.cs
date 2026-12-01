@@ -103,7 +103,7 @@ namespace Tests.Execution
 
         private interface ICommonInterface
         {
-            int Test { get; }
+            public int Test { get; }
         }
 
         private class Broken : ICommonInterface

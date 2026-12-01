@@ -8,7 +8,7 @@ namespace DataLoaderWithEFCore.Data.Repositories
 {
     public interface ICountryRepository
     {
-        Task<IDictionary<string, Country>> GetCountries(IEnumerable<string> countryCodes);
+        public Task<IDictionary<string, Country>> GetCountries(IEnumerable<string> countryCodes);
     }
 
     public class CountryRepository : ICountryRepository

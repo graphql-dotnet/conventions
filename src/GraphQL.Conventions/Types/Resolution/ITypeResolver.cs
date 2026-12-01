@@ -6,28 +6,28 @@ namespace GraphQL.Conventions.Types.Resolution
 {
     public interface ITypeResolver
     {
-        GraphSchemaInfo DeriveSchema(TypeInfo typeInfo);
+        public GraphSchemaInfo DeriveSchema(TypeInfo typeInfo);
 
-        GraphTypeInfo DeriveType(TypeInfo typeInfo);
+        public GraphTypeInfo DeriveType(TypeInfo typeInfo);
 
-        GraphEntityInfo ApplyAttributes(GraphEntityInfo entityInfo);
+        public GraphEntityInfo ApplyAttributes(GraphEntityInfo entityInfo);
 
-        void RegisterType(TypeInfo typeInfo, TypeRegistration typeRegistration);
+        public void RegisterType(TypeInfo typeInfo, TypeRegistration typeRegistration);
 
-        void RegisterType<TType>(TypeRegistration typeRegistration);
+        public void RegisterType<TType>(TypeRegistration typeRegistration);
 
-        void RegisterScalarType<TType>(string typeName);
+        public void RegisterScalarType<TType>(string typeName);
 
-        TypeRegistration LookupType(TypeInfo typeInfo);
+        public TypeRegistration LookupType(TypeInfo typeInfo);
 
-        void RegisterAttributesInAssembly(Type assemblyType);
+        public void RegisterAttributesInAssembly(Type assemblyType);
 
-        void IgnoreTypesFromNamespacesStartingWith(params string[] namespacesToIgnore);
+        public void IgnoreTypesFromNamespacesStartingWith(params string[] namespacesToIgnore);
 
-        void IgnoreTypes(Func<Type, MemberInfo, bool> ignoreTypeCallback);
+        public void IgnoreTypes(Func<Type, MemberInfo, bool> ignoreTypeCallback);
 
-        void AddExtensions(Type typeExtensions);
+        public void AddExtensions(Type typeExtensions);
 
-        GraphSchemaInfo ActiveSchema { get; set; }
+        public GraphSchemaInfo ActiveSchema { get; set; }
     }
 }

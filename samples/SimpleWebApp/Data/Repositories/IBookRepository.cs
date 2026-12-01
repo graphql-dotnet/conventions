@@ -4,12 +4,12 @@ namespace GraphQL.Conventions.Tests.Server.Data.Repositories
 {
     public interface IBookRepository
     {
-        int AddBook(BookDto book);
+        public int AddBook(BookDto book);
 
-        BookDto GetBookById(int id);
+        public BookDto GetBookById(int id);
 
-        IEnumerable<BookDto> GetBooksByIds(List<int> ids);
+        public IEnumerable<BookDto> GetBooksByIds(List<int> ids);
 
-        IEnumerable<BookDto> SearchForBooksByTitle(string searchString);
+        public IEnumerable<BookDto> SearchForBooksByTitle(string searchString);
     }
 }

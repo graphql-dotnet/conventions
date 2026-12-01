@@ -4,10 +4,10 @@ namespace GraphQL.Conventions.Attributes
 {
     public interface IAttribute
     {
-        AttributeApplicationPhase Phase { get; }
+        public AttributeApplicationPhase Phase { get; }
 
-        int ApplicationOrder { get; }
+        public int ApplicationOrder { get; }
 
-        List<IAttribute> AssociatedAttributes { get; }
+        public List<IAttribute> AssociatedAttributes { get; }
     }
 }

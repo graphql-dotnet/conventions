@@ -41,7 +41,7 @@ namespace Tests.Adapters.Engine
 
         private interface IEntity<T>
         {
-            T Id { get; }
+            public T Id { get; }
         }
 
         private interface IAccount : IEntity<int> { }

@@ -5,8 +5,8 @@ namespace GraphQL.Conventions
 {
     public interface IRequestDeserializer
     {
-        QueryInput GetQueryFromRequestBody(string requestBody);
+        public QueryInput GetQueryFromRequestBody(string requestBody);
 
-        Dictionary<string, object> ConvertJsonToDictionary(string json);
+        public Dictionary<string, object> ConvertJsonToDictionary(string json);
     }
 }

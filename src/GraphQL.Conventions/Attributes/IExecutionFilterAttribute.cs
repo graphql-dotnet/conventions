@@ -5,6 +5,6 @@ namespace GraphQL.Conventions.Attributes
 {
     public interface IExecutionFilterAttribute : IAttribute
     {
-        Task<object> Execute(IResolutionContext context, FieldResolutionDelegate next);
+        public Task<object> Execute(IResolutionContext context, FieldResolutionDelegate next);
     }
 }

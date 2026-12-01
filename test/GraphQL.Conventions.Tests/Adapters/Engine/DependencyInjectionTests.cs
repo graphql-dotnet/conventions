@@ -129,7 +129,7 @@ namespace Tests.Adapters.Engine
 
         private interface IRepository
         {
-            string GetValue();
+            public string GetValue();
         }
 
         private class Repository : IRepository
@@ -151,7 +151,7 @@ namespace Tests.Adapters.Engine
 
         private interface IDependency
         {
-            T Get<T>(T value);
+            public T Get<T>(T value);
         }
 
         private class Dependency : IDependency

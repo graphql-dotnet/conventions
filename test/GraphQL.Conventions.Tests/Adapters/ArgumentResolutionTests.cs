@@ -684,7 +684,7 @@ namespace Tests.Adapters
 
         private interface IDependency
         {
-            string GetValue();
+            public string GetValue();
         }
 
         private class Dependency : IDependency
