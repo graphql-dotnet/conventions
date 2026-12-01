@@ -6,6 +6,6 @@ namespace GraphQL.Conventions
 {
     public interface IDataLoaderContextProvider : IUserContext
     {
-        Task FetchData(CancellationToken token);
+        public Task FetchData(CancellationToken token);
     }
 }

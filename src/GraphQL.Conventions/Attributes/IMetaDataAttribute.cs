@@ -4,8 +4,8 @@ namespace GraphQL.Conventions.Attributes
 {
     public interface IMetaDataAttribute : IAttribute
     {
-        bool ShouldBeApplied(GraphEntityInfo entity);
+        public bool ShouldBeApplied(GraphEntityInfo entity);
 
-        void DeriveMetaData(GraphEntityInfo entity);
+        public void DeriveMetaData(GraphEntityInfo entity);
     }
 }

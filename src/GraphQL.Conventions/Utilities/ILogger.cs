@@ -5,12 +5,12 @@ namespace GraphQL.Conventions
 {
     public interface ILogger
     {
-        void Trace(string message);
+        public void Trace(string message);
 
-        void Info(string message);
+        public void Info(string message);
 
-        void Warning(string message, Exception exception = null);
+        public void Warning(string message, Exception exception = null);
 
-        void Error(string message, Exception exception = null);
+        public void Error(string message, Exception exception = null);
     }
 }

@@ -2,12 +2,12 @@ namespace GraphQL.Conventions.Attributes.MetaData.Utilities
 {
     public interface INameNormalizer
     {
-        string AsTypeName(string name);
+        public string AsTypeName(string name);
 
-        string AsFieldName(string name);
+        public string AsFieldName(string name);
 
-        string AsArgumentName(string name);
+        public string AsArgumentName(string name);
 
-        string AsEnumMemberName(string name);
+        public string AsEnumMemberName(string name);
     }
 }

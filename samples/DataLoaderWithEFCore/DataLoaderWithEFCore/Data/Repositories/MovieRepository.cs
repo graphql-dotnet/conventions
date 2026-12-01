@@ -7,11 +7,11 @@ namespace DataLoaderWithEFCore.Data.Repositories
 {
     public interface IMovieRepository
     {
-        Task<Movie> FindMovie(Guid id);
+        public Task<Movie> FindMovie(Guid id);
 
-        Task<Movie[]> GetMovies();
+        public Task<Movie[]> GetMovies();
 
-        Task<Movie> UpdateMovieTitle(Guid id, string newTitle);
+        public Task<Movie> UpdateMovieTitle(Guid id, string newTitle);
     }
 
     public class MovieRepository : IMovieRepository

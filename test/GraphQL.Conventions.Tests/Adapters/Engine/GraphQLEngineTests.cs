@@ -321,11 +321,11 @@ namespace Tests.Adapters.Engine
 
         private interface ISemanticVersion
         {
-            int MajorVersion { get; }
+            public int MajorVersion { get; }
 
-            int MinorVersion { get; }
+            public int MinorVersion { get; }
 
-            int Revision { get; }
+            public int Revision { get; }
         }
 
         private class ExtendedVersion : ISemanticVersion
@@ -442,12 +442,12 @@ namespace Tests.Adapters.Engine
 
         private interface Interface1
         {
-            string Field1 { get; }
+            public string Field1 { get; }
         }
 
         private interface Interface2
         {
-            string Field2 { get; }
+            public string Field2 { get; }
         }
 
         private class TypeFromTwoInterfaces : Interface1, Interface2

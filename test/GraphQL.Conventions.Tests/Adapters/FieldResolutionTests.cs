@@ -597,7 +597,7 @@ namespace Tests.Adapters
 
         public interface TestInterface
         {
-            string Value { get; }
+            public string Value { get; }
         }
 
         private class InterfaceImplementation1 : TestInterface

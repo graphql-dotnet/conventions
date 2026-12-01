@@ -5,12 +5,12 @@ namespace GraphQL.Conventions.Attributes.MetaData.Utilities
 {
     public interface IMappableTarget
     {
-        void MapArgument(GraphArgumentInfo entity, ParameterInfo parameterInfo);
+        public void MapArgument(GraphArgumentInfo entity, ParameterInfo parameterInfo);
 
-        void MapField(GraphFieldInfo entity, MemberInfo memberInfo);
+        public void MapField(GraphFieldInfo entity, MemberInfo memberInfo);
 
-        void MapEnumMember(GraphFieldInfo entity, FieldInfo fieldInfo);
+        public void MapEnumMember(GraphFieldInfo entity, FieldInfo fieldInfo);
 
-        void MapType(GraphTypeInfo entity, TypeInfo typeInfo);
+        public void MapType(GraphTypeInfo entity, TypeInfo typeInfo);
     }
 }

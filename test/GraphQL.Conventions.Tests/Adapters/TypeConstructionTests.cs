@@ -161,7 +161,7 @@ namespace Tests.Adapters
 
             public interface ITest
             {
-                int Test { get; }
+                public int Test { get; }
             }
             public class TestImpl : ITest
             {
@@ -203,7 +203,7 @@ namespace Tests.Adapters
 
         private interface IInterface
         {
-            int InterfaceField { get; }
+            public int InterfaceField { get; }
         }
 
         private class TypeImplementingInterfaces : IInterface
@@ -215,12 +215,12 @@ namespace Tests.Adapters
 
         private interface IInterface1
         {
-            int Field1 { get; }
+            public int Field1 { get; }
         }
 
         private interface IInterface2
         {
-            int Field2 { get; }
+            public int Field2 { get; }
         }
 
         private class TypeImplementingTwoInterfaces : IInterface1, IInterface2

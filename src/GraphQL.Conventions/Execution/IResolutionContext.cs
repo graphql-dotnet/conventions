@@ -7,26 +7,26 @@ namespace GraphQL.Conventions
 {
     public interface IResolutionContext
     {
-        object Source { get; }
+        public object Source { get; }
 
-        object GetArgument(string name, object defaultValue = null);
+        public object GetArgument(string name, object defaultValue = null);
 
-        object GetArgument(GraphArgumentInfo argument);
+        public object GetArgument(GraphArgumentInfo argument);
 
-        void SetArgument(string name, object value);
+        public void SetArgument(string name, object value);
 
-        object RootValue { get; }
+        public object RootValue { get; }
 
-        IUserContext UserContext { get; }
+        public IUserContext UserContext { get; }
 
-        IDependencyInjector DependencyInjector { get; }
+        public IDependencyInjector DependencyInjector { get; }
 
-        GraphFieldInfo FieldInfo { get; }
+        public GraphFieldInfo FieldInfo { get; }
 
-        CancellationToken CancellationToken { get; }
+        public CancellationToken CancellationToken { get; }
 
-        IEnumerable<string> Path { get; }
+        public IEnumerable<string> Path { get; }
 
-        IResolveFieldContext FieldContext { get; }
+        public IResolveFieldContext FieldContext { get; }
     }
 }

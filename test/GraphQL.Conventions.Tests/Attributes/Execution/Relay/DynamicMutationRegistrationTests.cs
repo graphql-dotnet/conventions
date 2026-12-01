@@ -57,7 +57,7 @@ namespace Tests.Attributes.Execution.Relay
             where TOutput : class, IRelayMutationOutputObject
         {
             [Ignore]
-            TOutput Mutate(NonNull<TInput> input);
+            public TOutput Mutate(NonNull<TInput> input);
         }
 
         private abstract class RelayInput : IRelayMutationInputObject

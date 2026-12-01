@@ -9,7 +9,7 @@ namespace DataLoaderWithEFCore.Data.Repositories
 {
     public interface IActorRepository
     {
-        Task<ILookup<Guid, Actor>> GetActorsPerMovie(IEnumerable<Guid> movieIds);
+        public Task<ILookup<Guid, Actor>> GetActorsPerMovie(IEnumerable<Guid> movieIds);
     }
 
     public class ActorRepository : IActorRepository

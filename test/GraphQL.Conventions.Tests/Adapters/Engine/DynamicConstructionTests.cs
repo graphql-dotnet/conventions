@@ -98,7 +98,7 @@ namespace Tests.Adapters.Engine
 
         private interface IUserRepository
         {
-            User GetUserById(string id);
+            public User GetUserById(string id);
         }
 
         private class UserRepository : IUserRepository

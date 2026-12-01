@@ -54,7 +54,7 @@ namespace GraphQL.Conventions.Tests.Server
             var userContext = new UserContext();
             var result = await _requestHandler
                 .ProcessRequestAsync(Request.New(body), userContext);
-            context.Response.Headers.Add("Content-Type", "application/json; charset=utf-8");
+            context.Response.ContentType = "application/json; charset=utf-8";
             context.Response.StatusCode = result.Errors?.Count > 0 ? 400 : 200;
             await context.Response.WriteAsync(result.GetBody());
         }

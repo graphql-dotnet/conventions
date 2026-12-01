@@ -648,7 +648,7 @@ namespace Tests.Adapters
 
         private interface ITestInterface
         {
-            string SomeField { get; }
+            public string SomeField { get; }
         }
 
         private class AnotherTestOutputObject { }

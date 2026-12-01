@@ -4,10 +4,10 @@ namespace GraphQL.Conventions.Adapters
 {
     public interface IGraphTypeAdapter<TSchemaType, TGraphType>
     {
-        TSchemaType DeriveSchema(GraphSchemaInfo schemaInfo);
+        public TSchemaType DeriveSchema(GraphSchemaInfo schemaInfo);
 
-        TGraphType DeriveType(GraphTypeInfo typeInfo);
+        public TGraphType DeriveType(GraphTypeInfo typeInfo);
 
-        void RegisterScalarType<TType>(string name);
+        public void RegisterScalarType<TType>(string name);
     }
 }
